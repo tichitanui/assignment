@@ -1,0 +1,165 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    /* Changed to Roboto */
+    display: flex;
+    flex-direction: column;
+    /* Stack main content and nav vertically */
+    justify-content: space-between;
+    /* Push nav to top/bottom */
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #fff;
+    overflow-y: hidden;
+}
+
+.main-content {
+    /* New class name to replace the old .body or .main-container */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Center the main block vertically */
+    flex-grow: 1;
+    /* Allows it to take up available space */
+    padding-top: 100px;
+}
+
+
+/* Navigation specific styling */
+
+.top-nav {
+    position: absolute;
+    /* Position the nav independently of flex flow */
+    top: 0;
+    right: 0;
+    padding: 15px;
+}
+
+.top-nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.top-nav li {
+    margin-left: 15px;
+}
+
+
+/* Logo specific styling */
+
+.logo-container {
+    /* Renamed from .google-logo */
+    margin-bottom: 25px;
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.g {
+    color: #4285F4;
+}
+
+.o1 {
+    color: #EA4335;
+}
+
+.o2 {
+    color: #FBBC05;
+}
+
+.g2 {
+    color: #4285F4;
+}
+
+.l {
+    color: #34A853;
+}
+
+.e {
+    color: #EA4335;
+}
+
+
+/* Search bar styling */
+
+.search-box-container {
+    /* Added this entire block, was missing before */
+    width: 480px;
+    margin-bottom: 30px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box-container:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, .28);
+    border-color: rgba(223, 225, 229, 0);
+}
+
+.search-input {
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 0 10px;
+}
+
+.search-icon,
+.mic-icon {
+    color: #9aa0a6;
+    cursor: pointer;
+}
+
+.mic-icon {
+    margin-left: 10px;
+}
+
+
+/* Buttons styling */
+
+.buttons {
+    text-align: center;
+}
+
+.buttons button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    padding: 10px 15px;
+    margin: 0 4px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+    color: #3c4043;
+    /* Added missing # */
+}
+
+.buttons button:hover {
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    background-color: #f8f9fa;
+    border: 1px solid #dadce0;
+    color: #202124;
+}
+
+.language-offer {
+    position: absolute;
+    bottom: 0;
+    font-size: 13px;
+    color: #202124;
+    padding: 10px;
+}
+
+.language-offer a {
+    color: #4285F4;
+    text-decoration: none;
+}
+
+.language-offer a:hover {
+    text-decoration: underline;
+}
